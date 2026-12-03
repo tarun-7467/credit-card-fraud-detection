@@ -1,0 +1,10 @@
+model,hyperparameters,validation_average_precision
+Random Forest,"{""max_depth"": 16, ""min_samples_leaf"": 5, ""n_estimators"": 100}",0.8031967339708459
+Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 10, ""n_estimators"": 100}",0.7847695504795731
+Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5, ""n_estimators"": 50}",0.7676402502758998
+Decision Tree,"{""max_depth"": null, ""min_samples_leaf"": 10}",0.7163785696355132
+Logistic Regression,"{""C"": 1.0}",0.6300872677700333
+Logistic Regression,"{""C"": 10.0}",0.6300054596563823
+Logistic Regression,"{""C"": 0.1}",0.6251810522924156
+Decision Tree,"{""max_depth"": 4, ""min_samples_leaf"": 1}",0.43652532799574084
+Decision Tree,"{""max_depth"": 8, ""min_samples_leaf"": 5}",0.43381268298633413
