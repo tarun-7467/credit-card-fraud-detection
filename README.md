@@ -4,9 +4,9 @@ The goal of this project is to accurately detect fraudulent credit card transact
 
 ## Dataset
 
-The dataset is provided by Kaggle: <https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud/data>.
+The dataset is provided by Kaggle: <https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud/data>. Kaggle lists the database license as Open Database and the contents license as Database Contents.
 
-This repository does not include the dataset. Download `creditcard.csv` from the Kaggle page and place it at the notebook's working directory.
+This repository does not include the dataset. Download `creditcard.csv` from the Kaggle page and place it at the path set by `DATA_PATH` in the notebook. You may need to update the file path `DATA_PATH` is being set to in the notebook, based on your local directory setup and naming conventions.
 
 The target is `Class` (1 = fraud, 0 = legitimate). Inputs are `Time`, `Amount`, and anonymized `V1` through `V28`.
 
